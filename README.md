@@ -2,6 +2,8 @@
 
 AI-powered Data Quality validation agent built with [Strands Agents SDK](https://github.com/strands-agents/sdk-python) and [Amazon Bedrock](https://aws.amazon.com/bedrock/). Deploys to [Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/) with a web dashboard for interactive validation.
 
+**Live Demo**: https://d3ar7q0s95fqxw.cloudfront.net/
+
 ## Architecture
 
 Two pipeline versions are available:
